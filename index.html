@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Raw Fit</title>
+  </head>
+  <body>
+    <div
+      style="
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+          ),
+          url(./assests/ff.jpg);
+      "
+      class="h-screen bg-center bg-cover"
+    >
+      <nav
+        class="flex items-center justify-between px-8 py-4 bg-black text-white"
+      >
+        <div class="flex items-center space-x-3">
+          <div class="w-1.5 h-8 bg-pink-500 rounded"></div>
+
+          <span class="text-2xl font-bold tracking-wider">
+            RAW <span class="text-pink-500">FIT</span>
+          </span>
+
+          <div class="w-1.5 h-8 bg-pink-500 rounded"></div>
+        </div>
+
+        <ul class="flex space-x-8 text-sm font-medium uppercase hidden lg:flex">
+          <li>
+            <a href="#home" class="hover:text-pink-500 transition">Accueil</a>
+          </li>
+          <li>
+            <a href="#programs" class="hover:text-pink-500 transition"
+              >Programmes</a
+            >
+          </li>
+          <li>
+            <a href="#coaching" class="hover:text-pink-500 transition"
+              >Coaching</a
+            >
+          </li>
+          <li>
+            <a href="#about" class="hover:text-pink-500 transition">À propos</a>
+          </li>
+          <li>
+            <a href="#contact" class="hover:text-pink-500 transition"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <section class="bg-black text-white py-12 px-8 md: px-12">
+      <div class="max-w-md mx-auto">
+        <h2 class="text-2xl font-bold mb-6 text-pink-500 text-center">
+          Horaires d'ouverture
+        </h2>
+        <ul class="space-y-2 text-lg font-medium">
+          <li class="flex justify-between">
+            <span>Lundi</span><span>8h - 21h30</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Mardi</span><span>8h - 21h30</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Mercredi</span><span>9h - 21h30</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Jeudi</span><span>8h - 21h30</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Vendredi</span><span>8h - 21h</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Samedi</span><span>9h - 13h</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section
+      class="relative bg-cover bg-center bg-no-repeat h-[85vh] flex items-center justify-center text-white "
+      style="background-image: url('./assests/m.jpg') "
+    >
+      <div class="absolute inset-0 bg-black/80"></div>
+
+      <div class="relative z-10 text-center px-4">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-4">
+          BIENVENUE CHEZ <span class="text-pink-500">RAW FIT</span>
+        </h1>
+        <p class="text-lg md:text-xl max-w-2xl mx-auto text-gray-200">
+          Votre salle de sport dédiée à la force, la santé et la transformation.
+          Rejoignez-nous et vivez l’expérience
+          <span class="text-pink-500 font-semibold">RAW FIT</span> !
+        </p>
+        <a
+          href="#programs"
+          class="mt-8 inline-block bg-pink-500 hover:bg-pink-600 text-white px-8 py-3 rounded-full font-semibold transition"
+        >
+          Découvrir nos programmes
+        </a>
+      </div>
+    </section>
+
+    <section class="bg-black text-white py-16 px-8">
+      <div
+        class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10"
+      >
+        
+        <div class="flex-1">
+          <h2 class="text-4xl font-extrabold mb-4">
+            À propos de <span class="text-pink-500">RAW FIT</span>
+          </h2>
+          <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+            Chez <span class="text-pink-500 font-semibold">RAW FIT</span>, nous
+            croyons que la force n’est pas seulement physique — c’est une
+            attitude. Nos coachs certifiés vous accompagnent pas à pas pour
+            atteindre vos objectifs, que ce soit la perte de poids, la prise de
+            muscle ou l’amélioration de votre endurance.
+          </p>
+          <a
+            href="#contact"
+            class="inline-block bg-pink-500 hover:bg-pink-600 text-white px-6 py-3 rounded-full font-semibold transition"
+          >
+            Commence maintenant
+          </a>
+        </div>
+
+        <div class="flex-1">
+          <img
+            src="./assests/b.jpg"
+            alt="Coach RAW FIT"
+            class="rounded-2xl shadow-lg w-full object-cover"
+          />
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-black text-white py-10 px-6">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div>
+          <h2 class="text-2xl font-bold mb-4">
+            RAW <span class="text-pink-500">FIT</span>
+          </h2>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Votre salle de sport dédiée à la force, la santé et la
+            transformation. Ensemble, atteignons vos objectifs physiques et
+            mentaux.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-semibold mb-4 text-pink-500">
+            Liens rapides
+          </h3>
+          <ul class="space-y-2 text-gray-300">
+            <li>
+              <a href="#home" class="hover:text-pink-500 transition">Accueil</a>
+            </li>
+            <li>
+              <a href="#programs" class="hover:text-pink-500 transition"
+                >Programmes</a
+              >
+            </li>
+            <li>
+              <a href="#coaching" class="hover:text-pink-500 transition"
+                >Coaching</a>
+            </li>
+            <li>
+              <a href="#contact" class="hover:text-pink-500 transition"
+                >Contact</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-semibold mb-4 text-pink-500">Contact</h3>
+          <ul class="space-y-2 text-gray-300">
+            <li>📍 Zighoud Youcef ,Constantine</li>
+            <li>📞 +213 555 55 55 55</li>
+            <li>✉️ contact@rawfit.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div
+        class="border-t border-gray-800 mt-10 pt-6 text-center text-gray-500 text-sm"
+      >
+        © 2025 <span class="text-pink-500 font-semibold">RAW FIT</span>. Tous
+        droits réservés.
+      </div>
+    </footer>
+  </body>
+</html>
